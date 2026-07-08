@@ -1,0 +1,7 @@
+1) GET /api/products
+2) GET /api/products/:id
+3) GET /api/products/filter?category=X&price=Y
+4) POST /api/auth/login
+5) POST /api/products
+6) PUT /api/products/:id
+7) DELETE /api/products/:id
